@@ -2,6 +2,17 @@
 
 An experimental study comparing **Q-Learning and Dyna-Q** using MATLAB, investigating how simulated planning influences learning efficiency, convergence speed, and sample complexity in a GridWorld environment.
 
+## Technologies Used
+
+- MATLAB
+- Reinforcement Learning
+- Q-Learning
+- Dyna-Q
+- Model-Based Reinforcement Learning
+- Temporal-Difference Learning
+- Statistical Analysis
+- Data Visualization
+
 ## Overview
 
 Reinforcement Learning (RL) enables an agent to learn optimal behavior by interacting with an environment and receiving feedback through rewards and penalties.
@@ -92,7 +103,7 @@ Experiments were conducted across 30 independent runs, with 200 episodes per run
 
 Measures the average number of steps required to reach the goal during each episode.
 
-**[FIGURE PLACEHOLDER: Learning Efficiency Comparison]**
+![Learning Efficiency Comparison](results/figures/qlearning_vs_dynaq_efficiency.png)
 
 ### 2. Sample Complexity
 
@@ -106,7 +117,7 @@ Evaluates cumulative reward against the number of real environment interactions.
 | 20 | 5,171.3 |
 | 50 | 4,778.2 |
 
-**[FIGURE PLACEHOLDER: Sample Complexity Comparison]**
+![Learning Efficiency Comparison](results/figures/learning_efficiency.png)
 
 The reported results show that increasing the number of planning steps reduces the number of real environment interactions required across the evaluated configurations.
 
@@ -122,7 +133,7 @@ Compares the average reward over the final 20 episodes.
 | 20 | 0.56333 |
 | 50 | 0.83667 |
 
-**[FIGURE PLACEHOLDER: Planning Steps vs Average Final Reward]**
+![Planning Steps vs Average Final Reward](results/figures/planning_step_analysis.png)
 
 The results indicate that planning performance is not strictly monotonic. More planning updates do not necessarily produce better rewards in every configuration.
 
@@ -136,7 +147,7 @@ The results indicate that planning performance is not strictly monotonic. More p
 | 20 | 100% |
 | 50 | 100% |
 
-**[FIGURE PLACEHOLDER: Success Rate Comparison]**
+![Success Rate Comparison](results/figures/success_rate.png)
 
 All configurations achieved a 100% success rate over the final evaluation window.
 
@@ -151,7 +162,7 @@ Convergence was evaluated using a rolling window of 10 episodes, with a threshol
 | Q-Learning | 7 |
 | Dyna-Q (10 Planning Steps) | 2 |
 
-**[FIGURE PLACEHOLDER: Q-Learning vs Dyna-Q Convergence]**
+![Q-Learning vs Dyna-Q Convergence](results/figures/final_algorithm_comparison.png)
 
 Dyna-Q reached the defined convergence threshold earlier than standard Q-Learning in the reported experiment.
 
@@ -177,23 +188,23 @@ The project includes:
 - Learned policy visualization.
 - Direct Q-Learning vs Dyna-Q comparison charts.
 
-**[FIGURE PLACEHOLDER: Learned GridWorld Policy]**
+![Learned GridWorld Policy](results/figures/learned_policy.png)
 
 ## Project Structure
 
 ```text
-dyna-q-vs-q-learning/
+dyniq/
 │
 ├── README.md
 ├── LICENSE
 ├── .gitignore
 │
 ├── src/
-│   └── DynaQ_Comparative_Analysis.m
+│   └── dyniq_code.m
 │
 ├── results/
 │   ├── figures/
-│   └── experiment_summary.md
+│   └── experimentation_summary.md
 │
 └── docs/
     └── methodology.md
@@ -213,13 +224,13 @@ No external MATLAB toolboxes are required for the core implementation.
 1. Clone the repository:
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/dyna-q-vs-q-learning.git
+git clone https://github.com/ClusterClassifier/dyniq.git
 ```
 
 2. Navigate to the project directory:
 
 ```bash
-cd dyna-q-vs-q-learning
+cd dyniq
 ```
 
 3. Open MATLAB.
@@ -229,7 +240,7 @@ cd dyna-q-vs-q-learning
 5. Execute:
 
 ```matlab
-DynaQ_Comparative_Analysis
+dyniq_code.m
 ```
 
 The script performs the experiments, generates visualizations, and displays the evaluation tables.
@@ -244,24 +255,11 @@ The script performs the experiments, generates visualizations, and displays the 
 - Explore additional reinforcement learning algorithms such as SARSA and prioritized sweeping.
 - Extend the experiments to continuous or more complex environments.
 
-## Technologies Used
-
-- MATLAB
-- Reinforcement Learning
-- Q-Learning
-- Dyna-Q
-- Model-Based Reinforcement Learning
-- Temporal-Difference Learning
-- Statistical Analysis
-- Data Visualization
-
 ## Author
 
 **Manu Sharma**
 
 Machine Learning | Reinforcement Learning | MATLAB
-
-[GitHub Profile](https://github.com/ClusterClassifier)
 
 ---
 
